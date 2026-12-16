@@ -1,0 +1,102 @@
+{
+  "personas": [
+    {
+      "id": "D1",
+      "nombre": "Dev 1",
+      "capacidad_puntos": 8
+    },
+    {
+      "id": "D2",
+      "nombre": "Dev 2",
+      "capacidad_puntos": 5
+    },
+    {
+      "id": "D3",
+      "nombre": "Dev 3",
+      "capacidad_puntos": 8
+    }
+  ],
+  "tareas": [
+    {
+      "id": "TK-1",
+      "titulo": "Formulario de registro",
+      "puntos": 3,
+      "estado": "en_progreso",
+      "asignada_a": "D1",
+      "etiquetas": [
+        "frontend"
+      ]
+    },
+    {
+      "id": "TK-2",
+      "titulo": "API de usuarios",
+      "puntos": 5,
+      "estado": "pendiente",
+      "asignada_a": null,
+      "etiquetas": [
+        "backend"
+      ]
+    },
+    {
+      "id": "TK-3",
+      "titulo": "Pruebas del login",
+      "puntos": 2,
+      "estado": "hecha",
+      "asignada_a": "D2",
+      "etiquetas": [
+        "pruebas"
+      ]
+    },
+    {
+      "id": "TK-4",
+      "titulo": "Pipeline de CI",
+      "puntos": 3,
+      "estado": "pendiente",
+      "asignada_a": null,
+      "etiquetas": [
+        "devops"
+      ]
+    },
+    {
+      "id": "TK-5",
+      "titulo": "Diseño de base de datos",
+      "puntos": 5,
+      "estado": "en_progreso",
+      "asignada_a": "D2",
+      "etiquetas": [
+        "backend"
+      ]
+    },
+    {
+      "id": "TK-6",
+      "titulo": "Documentar la API",
+      "puntos": 1,
+      "estado": "pendiente",
+      "asignada_a": null,
+      "etiquetas": [
+        "documentacion"
+      ]
+    },
+    {
+      "id": "TK-7",
+      "titulo": "Corregir error del menú",
+      "puntos": 2,
+      "estado": "en_progreso",
+      "asignada_a": "D1",
+      "etiquetas": [
+        "frontend",
+        "error"
+      ]
+    },
+    {
+      "id": "TK-8",
+      "titulo": "Revisión de seguridad",
+      "puntos": 3,
+      "estado": "pendiente",
+      "asignada_a": null,
+      "etiquetas": [
+        "seguridad"
+      ]
+    }
+  ]
+}
